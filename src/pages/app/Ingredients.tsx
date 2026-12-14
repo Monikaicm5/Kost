@@ -380,7 +380,7 @@ export default function Ingredients() {
                         )}
                       </td>
                       <td className="px-4 py-3 text-[13px] text-muted">
-                        {used > 0 ? t('ingredients.usedInCount', { count: used }) : t('ingredients.notUsed')}
+                        {used > 0 ? t(used === 1 ? 'ingredients.usedInCountOne' : 'ingredients.usedInCount', { count: used }) : t('ingredients.notUsed')}
                       </td>
                       <td className="px-4 py-3 text-[13px] whitespace-nowrap text-muted">{fmt.date(ing.updatedAt)}</td>
                       <td className="px-4 py-3">

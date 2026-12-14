@@ -44,8 +44,10 @@ export default function Overview() {
       (e) => e.category,
       (e) => e.amount,
     );
-    const top = rows.slice(0, 6).map((r) => ({ label: t(`expenseCategories.${r.key}`), value: r.total }));
-    const rest = rows.slice(6).reduce((s, r) => s + r.total, 0);
+    // Show the six largest named categories; fold the rest (and "other") into one row.
+    const named = rows.filter((r) => r.key !== 'other');
+    const top = named.slice(0, 6).map((r) => ({ label: t(`expenseCategories.${r.key}`), value: r.total }));
+    const rest = named.slice(6).reduce((s, r) => s + r.total, 0) + (rows.find((r) => r.key === 'other')?.total ?? 0);
     if (rest > 0) top.push({ label: t('expenseCategories.other'), value: rest });
     return top;
   }, [state.expenses, range, t]);

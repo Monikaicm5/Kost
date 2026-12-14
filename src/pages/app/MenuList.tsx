@@ -71,7 +71,7 @@ export default function MenuList() {
                 </option>
               ))}
             </Select>
-            <p className="text-[13px] text-muted sm:ml-auto">{t('common.items', { count: filtered.length })}</p>
+            <p className="text-[13px] text-muted sm:ml-auto">{t(filtered.length === 1 ? 'common.itemsOne' : 'common.items', { count: filtered.length })}</p>
           </div>
 
           {filtered.length === 0 ? (

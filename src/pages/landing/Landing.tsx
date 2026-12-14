@@ -77,7 +77,7 @@ function ProductPreview() {
   const items = [...costed].sort((a, b) => (b.cost.foodCostPct ?? 0) - (a.cost.foodCostPct ?? 0)).slice(0, 3);
 
   return (
-    <figure className="relative" aria-label={t('landing.preview.label')}>
+    <figure className="relative min-w-0" aria-label={t('landing.preview.label')}>
       <div className="absolute -inset-4 -z-10 rounded-[32px] bg-lime/40 blur-3xl" aria-hidden />
       <div className="on-dark overflow-hidden rounded-[22px] border border-white/10 bg-carbon p-2 shadow-pop">
         <div className="flex items-center justify-between px-3 py-2">
@@ -211,13 +211,12 @@ export default function Landing() {
             aria-hidden
           />
           <div className="relative mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
-            <div>
+            <div className="min-w-0">
               <Eyebrow>{t('landing.hero.eyebrow')}</Eyebrow>
-              <h1 className="text-[42px] leading-[1.02] font-bold tracking-[-0.035em] sm:text-6xl lg:text-[68px]">
+              <h1 className="text-[40px] leading-[1.04] break-words font-bold tracking-[-0.035em] sm:text-6xl lg:text-[68px]">
                 {t('landing.hero.title1')}{' '}
-                <span className="relative inline whitespace-normal">
-                  <span className="relative z-10">{t('landing.hero.title2')}</span>
-                  <span className="absolute inset-x-[-4px] bottom-[0.06em] -z-0 h-[0.38em] rounded-sm bg-lime" aria-hidden />
+                <span className="box-decoration-clone bg-[linear-gradient(transparent_58%,var(--color-lime)_58%,var(--color-lime)_92%,transparent_92%)] px-1">
+                  {t('landing.hero.title2')}
                 </span>
               </h1>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">{t('landing.hero.body')}</p>

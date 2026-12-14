@@ -132,10 +132,11 @@ export default function Simulator() {
   const m0 = c0 * u0;
 
   // Simulated figures
-  const p1 = clampNum(scenario.price, 0, 100_000, p0);
+  // Untouched fields use the exact current values, not their rounded display text.
+  const p1 = scenario.price === baseline.price ? p0 : clampNum(scenario.price, 0, 100_000, p0);
   const change = clampNum(scenario.ingredientChange, -90, 500, 0);
   const i1 = i0 * (1 + change / 100);
-  const d1 = clampNum(scenario.directCosts, 0, 10_000, d0);
+  const d1 = scenario.directCosts === baseline.directCosts ? d0 : clampNum(scenario.directCosts, 0, 10_000, d0);
   const target = clampNum(scenario.target, 1, 100, item.targetFoodCostPct);
   const u1 = Math.round(clampNum(scenario.volume, 0, 1_000_000, u0));
   const fc1 = safeDivide(i1, p1);

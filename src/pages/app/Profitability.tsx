@@ -163,7 +163,7 @@ export default function Profitability() {
                   const monthly = monthlyContribution({ item, cost });
                   return (
                     <tr key={item.id} className="border-b border-line/70 last:border-0 hover:bg-paper/60">
-                      <td className="px-3 py-3">
+                      <td className="min-w-[190px] px-3 py-3">
                         <Link to={`/app/menu/${item.id}`} className="font-medium hover:underline hover:decoration-lime hover:decoration-2 hover:underline-offset-4">
                           {item.name}
                         </Link>
