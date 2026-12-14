@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand */
+  --color-lime: #d9fa65;
+  --color-lime-hover: #cdf03f;
+  --color-lime-soft: #f3fdd6;
+  --color-carbon: #121212;
+  --color-carbon-2: #1c1c1c;
+  --color-carbon-3: #2a2a2a;
+  --color-paper: #f7f7f2;
+  --color-brand-gray: #888888;
+
+  /* Text & lines (accessible on paper and white) */
+  --color-ink: #121212;
+  --color-muted: #5c5c57; /* 6.3:1 on #f7f7f2 */
+  --color-line: #e5e5de;
+  --color-line-strong: #d4d4cb;
+
+  /* Financial semantics */
+  --color-positive: #157a3a;
+  --color-positive-soft: #e7f6ec;
+  --color-negative: #c0262d;
+  --color-negative-soft: #fdebec;
+  --color-warning: #8a5a00;
+  --color-warning-soft: #fff4d6;
+  --color-info: #1d5fb8;
+  --color-info-soft: #e8f0fc;
+
+  --shadow-card: 0 1px 2px rgb(18 18 18 / 0.04), 0 1px 1px rgb(18 18 18 / 0.02);
+  --shadow-pop: 0 12px 32px -8px rgb(18 18 18 / 0.18), 0 2px 6px rgb(18 18 18 / 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-carbon);
+    outline-offset: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-lime);
+  }
+  input[type='number']::-webkit-inner-spin-button {
+    opacity: 0.4;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Range slider in brand colors */
+.kosts-range {
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--color-line);
+  cursor: pointer;
+}
+.kosts-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--color-lime);
+  border: 2px solid var(--color-carbon);
+}
+.kosts-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--color-lime);
+  border: 2px solid var(--color-carbon);
+}
+
+@keyframes kosts-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-up {
+  animation: kosts-fade-up 220ms ease-out both;
+}
+
+/* Recharts: remove the default focus outline on the SVG surface; bars keep keyboard tooltips via the table view. */
+.recharts-wrapper .recharts-surface:focus {
+  outline: none;
+}
