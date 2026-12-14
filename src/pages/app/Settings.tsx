@@ -1,4 +1,4 @@
-import { RotateCcw } from 'lucide-react';
+import { Phone, RotateCcw } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '../../components/ui/Button';
@@ -9,6 +9,7 @@ import { Field, Input, Select } from '../../components/ui/Form';
 import { PageHeader } from '../../components/ui/PageHeader';
 import { useToast } from '../../components/ui/Toast';
 import { LANGUAGES, useI18n } from '../../i18n';
+import { SUPPORT_PHONE_DISPLAY, SUPPORT_PHONE_TEL } from '../../lib/contact';
 import { RESTAURANT_TYPES, type Language, type RestaurantType, type Settings } from '../../lib/types';
 import { hasErrors, parseNumber, validatePercent, validateText } from '../../lib/validation';
 import { resetDemo, setAllTargets, updateSettings } from '../../store/actions';
@@ -159,6 +160,17 @@ export default function SettingsPage() {
           <Link to="/#pricing" className="text-sm font-semibold underline decoration-lime decoration-2 underline-offset-4">
             {t('settings.seePricing')}
           </Link>
+        </div>
+      </Card>
+
+      <Card>
+        <CardHeader title={t('settings.support')} />
+        <div className="flex flex-wrap items-center justify-between gap-3 p-5">
+          <p className="text-sm text-muted">{t('settings.supportHelp')}</p>
+          <a href={`tel:${SUPPORT_PHONE_TEL}`} className="inline-flex items-center gap-2 text-sm font-semibold underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon">
+            <Phone size={16} aria-hidden />
+            {SUPPORT_PHONE_DISPLAY}
+          </a>
         </div>
       </Card>
 

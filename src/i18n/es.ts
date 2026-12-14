@@ -525,6 +525,8 @@ const es: Dictionary = {
     planName: 'Profesional (demo)',
     planHelp: 'La facturación no está activa en la demo. Consulta los precios en el sitio web.',
     seePricing: 'Ver precios',
+    support: 'Ayuda y soporte',
+    supportHelp: '¿Preguntas sobre KOSTS? Llámanos o escríbenos.',
     demo: 'Datos de demostración',
     demoHelp: 'Restaura los datos ficticios originales de Flavors of Cabimas. Se perderán todos tus cambios en este navegador.',
     resetTitle: '¿Restablecer los datos demo?',
@@ -687,6 +689,8 @@ const es: Dictionary = {
       a6: 'No. La demo de Flavors of Cabimas usa cifras totalmente ficticias. Los cambios que hagas se guardan solo en tu navegador y nunca afectan a nadie más.',
       q7: '¿Las recomendaciones se generan con IA?',
       a7: 'Hoy no. Las recomendaciones provienen de reglas financieras transparentes aplicadas a tus datos. Las recomendaciones con IA están planificadas para un plan futuro.',
+      more: '¿Tienes más preguntas?',
+      contact: 'Llámanos o escríbenos al',
     },
     cta: {
       title: 'Conoce tus costos. Domina tus ganancias.',
@@ -700,6 +704,7 @@ const es: Dictionary = {
       about: 'Un proyecto de emprendimiento de Florida Atlantic University.',
       demoNote: 'Los datos de la demo son ficticios. KOSTS no es un servicio contable ni tributario.',
       rights: '© {year} KOSTS. Todos los derechos reservados.',
+      contact: '¿Preguntas? Llama o escribe al',
     },
   },
 };

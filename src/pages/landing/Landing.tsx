@@ -32,6 +32,7 @@ import { useI18n } from '../../i18n';
 import { bucketKey, bucketsInRange, presetRange, today } from '../../lib/dates';
 import { averageFoodCostPct, summarize } from '../../lib/finance';
 import { generateRuleInsights } from '../../lib/insights';
+import { SUPPORT_PHONE_DISPLAY, SUPPORT_PHONE_TEL } from '../../lib/contact';
 import { useAppState } from '../../store/store';
 
 function Eyebrow({ children, dark }: { children: string; dark?: boolean }) {
@@ -397,6 +398,13 @@ export default function Landing() {
             <div>
               <Eyebrow>{t('landing.faq.eyebrow')}</Eyebrow>
               <h2 className="text-4xl font-bold sm:text-5xl">{t('landing.faq.title')}</h2>
+              <div className="mt-8 rounded-2xl border border-line bg-paper p-5">
+                <p className="font-semibold">{t('landing.faq.more')}</p>
+                <p className="mt-1 text-sm text-muted">
+                  {t('landing.faq.contact')}{' '}
+                  <a href={`tel:${SUPPORT_PHONE_TEL}`} className="font-semibold text-carbon underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon">{SUPPORT_PHONE_DISPLAY}</a>
+                </p>
+              </div>
             </div>
             <div className="divide-y divide-line border-y border-line">
               {[1, 2, 3, 4, 5, 6, 7].map((n) => (
@@ -446,6 +454,10 @@ export default function Landing() {
           <div>
             <h2 className="text-[12px] font-semibold tracking-wider text-muted uppercase">{t('landing.footer.company')}</h2>
             <p className="mt-3 text-sm text-muted">{t('landing.footer.about')}</p>
+            <p className="mt-3 text-sm text-muted">
+              {t('landing.footer.contact')}{' '}
+              <a href={`tel:${SUPPORT_PHONE_TEL}`} className="font-semibold text-carbon underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon">{SUPPORT_PHONE_DISPLAY}</a>
+            </p>
             <p className="mt-3 text-[12px] text-muted">{t('landing.footer.demoNote')}</p>
           </div>
         </div>
