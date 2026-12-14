@@ -92,7 +92,7 @@ export default function MenuList() {
                         <Badge>{t(`menuCategories.${item.category}`)}</Badge>
                         <StatusBadge status={cost.status} label={t(`status.${cost.status}`)} />
                       </div>
-                      <h2 className="mt-3 text-lg font-semibold leading-snug group-hover:underline group-hover:decoration-lime group-hover:decoration-2 group-hover:underline-offset-4">
+                      <h2 className="mt-3 text-lg font-semibold leading-snug group-hover:underline group-hover:decoration-pink group-hover:decoration-2 group-hover:underline-offset-4">
                         {item.name}
                       </h2>
                       <p className="mt-1 line-clamp-2 text-[13px] text-muted">{item.description}</p>

@@ -12,7 +12,7 @@ import {
 import { cn } from './cn';
 
 const CONTROL =
-  'w-full rounded-xl border bg-white px-3 text-sm text-carbon placeholder:text-brand-gray transition-colors focus:outline-none focus-visible:outline-none focus:border-carbon focus:ring-2 focus:ring-lime disabled:bg-paper disabled:text-muted';
+  'w-full rounded-xl border bg-white px-3 text-sm text-carbon placeholder:text-brand-gray transition-colors focus:outline-none focus-visible:outline-none focus:border-brand focus:ring-2 focus:ring-brand/25 disabled:bg-paper disabled:text-muted';
 
 interface FieldProps {
   label: ReactNode;

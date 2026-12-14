@@ -37,8 +37,8 @@ import { useAppState } from '../../store/store';
 
 function Eyebrow({ children, dark }: { children: string; dark?: boolean }) {
   return (
-    <p className={cn('mb-3 inline-flex items-center gap-2 text-[12px] font-semibold tracking-[0.14em] uppercase', dark ? 'text-lime' : 'text-muted')}>
-      <span className={cn('h-1.5 w-1.5 rounded-[2px]', dark ? 'bg-lime' : 'bg-carbon')} aria-hidden />
+    <p className={cn('mb-3 inline-flex items-center gap-2 text-[12px] font-semibold tracking-[0.14em] uppercase', dark ? 'text-pink-light' : 'text-muted')}>
+      <span className={cn('h-1.5 w-1.5 rounded-[2px]', dark ? 'bg-pink' : 'bg-carbon')} aria-hidden />
       {children}
     </p>
   );
@@ -79,7 +79,7 @@ function ProductPreview() {
 
   return (
     <figure className="relative min-w-0" aria-label={t('landing.preview.label')}>
-      <div className="absolute -inset-4 -z-10 rounded-[32px] bg-lime/40 blur-3xl" aria-hidden />
+      <div className="absolute -inset-4 -z-10 rounded-[32px] bg-brand/25 blur-3xl" aria-hidden />
       <div className="on-dark overflow-hidden rounded-[22px] border border-white/10 bg-carbon p-2 shadow-pop">
         <div className="flex items-center justify-between px-3 py-2">
           <div className="flex gap-1.5" aria-hidden>
@@ -107,8 +107,8 @@ function ProductPreview() {
             </div>
           </div>
           <div className="grid gap-2">
-            <div className="rounded-xl bg-lime p-3 text-carbon">
-              <p className="text-[11px] font-medium text-carbon/70">{t('landing.preview.profit')}</p>
+            <div className="rounded-xl bg-brand p-3 text-white">
+              <p className="text-[11px] font-medium text-white/75">{t('landing.preview.profit')}</p>
               <p className="font-display tabular text-xl font-semibold">{fmt.money(summary.operatingProfit)}</p>
               {summary.operatingMargin !== null && <p className="tabular text-[11px] font-medium">{fmt.pct(summary.operatingMargin)}</p>}
             </div>
@@ -119,7 +119,7 @@ function ProductPreview() {
           </div>
           {alert && (
             <div className="flex items-start gap-2 rounded-xl bg-white/[0.04] p-3 text-[12px] text-white ring-1 ring-white/[0.06] sm:col-span-3">
-              <Lightbulb size={14} className="mt-0.5 shrink-0 text-lime" aria-hidden />
+              <Lightbulb size={14} className="mt-0.5 shrink-0 text-pink-light" aria-hidden />
               <span>{t(`insights.kinds.${alert.kind}.title`, alert.params)}</span>
             </div>
           )}
@@ -179,7 +179,7 @@ export default function Landing() {
 
   return (
     <div className="min-h-screen bg-paper">
-      <a href="#top" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-lime focus:px-4 focus:py-2">
+      <a href="#top" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-white">
         {t('app.skipToContent')}
       </a>
 
@@ -216,7 +216,7 @@ export default function Landing() {
               <Eyebrow>{t('landing.hero.eyebrow')}</Eyebrow>
               <h1 className="text-[40px] leading-[1.04] break-words font-bold tracking-[-0.035em] sm:text-6xl lg:text-[68px]">
                 {t('landing.hero.title1')}{' '}
-                <span className="box-decoration-clone bg-[linear-gradient(transparent_58%,var(--color-lime)_58%,var(--color-lime)_92%,transparent_92%)] px-1">
+                <span className="box-decoration-clone bg-[linear-gradient(transparent_58%,var(--color-pink-light)_58%,var(--color-pink-light)_92%,transparent_92%)] px-1">
                   {t('landing.hero.title2')}
                 </span>
               </h1>
@@ -273,11 +273,11 @@ export default function Landing() {
               </ul>
             </div>
             <div className="on-dark rounded-2xl bg-carbon p-7 text-white">
-              <p className="text-sm font-semibold tracking-wide text-lime uppercase">{t('landing.transform.after')}</p>
+              <p className="text-sm font-semibold tracking-wide text-pink-light uppercase">{t('landing.transform.after')}</p>
               <ul className="mt-5 space-y-4">
                 {['a1', 'a2', 'a3', 'a4'].map((k) => (
                   <li key={k} className="flex items-start gap-3 text-[15px]">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-lime text-carbon" aria-hidden>
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-pink text-white" aria-hidden>
                       <Check size={13} strokeWidth={3} />
                     </span>
                     {t(`landing.transform.${k}`)}
@@ -297,7 +297,7 @@ export default function Landing() {
           <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {benefits.map(([Icon, k]) => (
               <div key={k}>
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-lime text-carbon" aria-hidden>
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-soft text-brand" aria-hidden>
                   <Icon size={20} />
                 </span>
                 <h3 className="mt-5 text-lg font-semibold">{t(`landing.benefits.${k}Title`)}</h3>
@@ -333,7 +333,7 @@ export default function Landing() {
           <ol className="mt-14 grid gap-8 md:grid-cols-4">
             {['s1', 's2', 's3', 's4'].map((k, i) => (
               <li key={k} className="relative">
-                <span className="font-display flex h-12 w-12 items-center justify-center rounded-2xl bg-carbon text-lg font-bold text-lime">{i + 1}</span>
+                <span className="font-display flex h-12 w-12 items-center justify-center rounded-2xl bg-carbon text-lg font-bold text-pink-light">{i + 1}</span>
                 <h3 className="mt-5 text-lg font-semibold">{t(`landing.how.${k}Title`)}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{t(`landing.how.${k}Body`)}</p>
               </li>
@@ -359,7 +359,7 @@ export default function Landing() {
               >
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-xl font-semibold">{t(`landing.pricing.${p.key}Name`)}</h3>
-                  {p.highlight && <Badge tone="lime">{t('landing.pricing.popular')}</Badge>}
+                  {p.highlight && <Badge tone="brand">{t('landing.pricing.popular')}</Badge>}
                   {p.planned && <Badge tone="neutral">{t('landing.pricing.planned')}</Badge>}
                 </div>
                 <p className={cn('mt-1 text-sm', p.highlight ? 'text-white/65' : 'text-muted')}>{t(`landing.pricing.${p.key}Desc`)}</p>
@@ -370,7 +370,7 @@ export default function Landing() {
                 <ul className="mt-7 flex-1 space-y-3">
                   {Array.from({ length: p.features }, (_, i) => (
                     <li key={i} className="flex items-start gap-2.5 text-sm">
-                      <Check size={16} className={cn('mt-0.5 shrink-0', p.highlight ? 'text-lime' : p.planned ? 'text-brand-gray' : 'text-positive')} aria-hidden />
+                      <Check size={16} className={cn('mt-0.5 shrink-0', p.highlight ? 'text-pink-light' : p.planned ? 'text-brand-gray' : 'text-positive')} aria-hidden />
                       <span className={p.planned ? 'text-muted' : ''}>
                         {t(`landing.pricing.${p.key}F${i + 1}`)}
                         {p.planned && <span className="ml-2 text-[11px] font-semibold text-muted uppercase">· {t('landing.pricing.comingSoon')}</span>}
@@ -402,7 +402,7 @@ export default function Landing() {
                 <p className="font-semibold">{t('landing.faq.more')}</p>
                 <p className="mt-1 text-sm text-muted">
                   {t('landing.faq.contact')}{' '}
-                  <a href={`tel:${SUPPORT_PHONE_TEL}`} className="font-semibold text-carbon underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon">{SUPPORT_PHONE_DISPLAY}</a>
+                  <a href={`tel:${SUPPORT_PHONE_TEL}`} className="font-semibold text-carbon underline decoration-pink decoration-2 underline-offset-4 hover:decoration-carbon">{SUPPORT_PHONE_DISPLAY}</a>
                 </p>
               </div>
             </div>
@@ -456,7 +456,7 @@ export default function Landing() {
             <p className="mt-3 text-sm text-muted">{t('landing.footer.about')}</p>
             <p className="mt-3 text-sm text-muted">
               {t('landing.footer.contact')}{' '}
-              <a href={`tel:${SUPPORT_PHONE_TEL}`} className="font-semibold text-carbon underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon">{SUPPORT_PHONE_DISPLAY}</a>
+              <a href={`tel:${SUPPORT_PHONE_TEL}`} className="font-semibold text-carbon underline decoration-pink decoration-2 underline-offset-4 hover:decoration-carbon">{SUPPORT_PHONE_DISPLAY}</a>
             </p>
             <p className="mt-3 text-[12px] text-muted">{t('landing.footer.demoNote')}</p>
           </div>

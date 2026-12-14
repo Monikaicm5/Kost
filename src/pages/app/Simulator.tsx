@@ -222,10 +222,10 @@ export default function Simulator() {
             <div className="on-dark rounded-2xl bg-carbon p-5 text-white">
               <div className="flex items-center justify-between gap-2">
                 <p className="text-[13px] text-white/70">{t('simulator.impact')}</p>
-                <Badge tone="lime">{t('common.estimate')}</Badge>
+                <Badge tone="brand">{t('common.estimate')}</Badge>
               </div>
               <p
-                className={cn('font-display tabular mt-2 text-4xl font-semibold', impact > 0.005 ? 'text-lime' : impact < -0.005 ? 'text-[#ff8a8f]' : 'text-white')}
+                className={cn('font-display tabular mt-2 text-4xl font-semibold', impact > 0.005 ? 'text-positive-light' : impact < -0.005 ? 'text-[#ff8a8f]' : 'text-white')}
                 aria-live="polite"
               >
                 {impact > 0.005 ? '+' : ''}

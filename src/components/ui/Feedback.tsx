@@ -18,7 +18,7 @@ export function EmptyState({
 }) {
   return (
     <div className={cn('flex flex-col items-center justify-center px-6 py-14 text-center', className)}>
-      <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-lime-soft text-carbon ring-1 ring-lime">
+      <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-soft text-brand ring-1 ring-brand/30">
         <Icon size={22} aria-hidden />
       </div>
       <h3 className="text-base font-semibold">{title}</h3>
@@ -28,14 +28,14 @@ export function EmptyState({
   );
 }
 
-type Tone = 'neutral' | 'positive' | 'negative' | 'warning' | 'info' | 'lime' | 'dark';
+type Tone = 'neutral' | 'positive' | 'negative' | 'warning' | 'info' | 'brand' | 'dark';
 const TONES: Record<Tone, string> = {
   neutral: 'bg-carbon/[0.05] text-muted',
   positive: 'bg-positive-soft text-positive',
   negative: 'bg-negative-soft text-negative',
   warning: 'bg-warning-soft text-warning',
   info: 'bg-info-soft text-info',
-  lime: 'bg-lime text-carbon',
+  brand: 'bg-brand text-white',
   dark: 'bg-carbon text-white',
 };
 

@@ -1,6 +1,6 @@
 // Chart colors come from a validated, colorblind-safe categorical palette
 // (adjacent slots 1–2 separate under all common color-vision deficiencies).
-// Brand lime is reserved for UI accents: it lacks contrast as a mark on white.
+// Brand purple/pink are reserved for UI accents so they never read as a data series.
 export const VIZ = {
   revenue: '#257de0',
   expenses: '#f47230',

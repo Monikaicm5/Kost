@@ -154,10 +154,10 @@ export default function SettingsPage() {
       </Card>
 
       <Card>
-        <CardHeader title={t('settings.plan')} action={<Badge tone="lime">{t('settings.planName')}</Badge>} />
+        <CardHeader title={t('settings.plan')} action={<Badge tone="brand">{t('settings.planName')}</Badge>} />
         <div className="flex flex-wrap items-center justify-between gap-3 p-5">
           <p className="text-sm text-muted">{t('settings.planHelp')}</p>
-          <Link to="/#pricing" className="text-sm font-semibold underline decoration-lime decoration-2 underline-offset-4">
+          <Link to="/#pricing" className="text-sm font-semibold underline decoration-pink decoration-2 underline-offset-4">
             {t('settings.seePricing')}
           </Link>
         </div>
@@ -167,7 +167,7 @@ export default function SettingsPage() {
         <CardHeader title={t('settings.support')} />
         <div className="flex flex-wrap items-center justify-between gap-3 p-5">
           <p className="text-sm text-muted">{t('settings.supportHelp')}</p>
-          <a href={`tel:${SUPPORT_PHONE_TEL}`} className="inline-flex items-center gap-2 text-sm font-semibold underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon">
+          <a href={`tel:${SUPPORT_PHONE_TEL}`} className="inline-flex items-center gap-2 text-sm font-semibold underline decoration-pink decoration-2 underline-offset-4 hover:decoration-carbon">
             <Phone size={16} aria-hidden />
             {SUPPORT_PHONE_DISPLAY}
           </a>

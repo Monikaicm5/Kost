@@ -59,7 +59,7 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
       <div className="mx-3 mb-4 rounded-xl bg-white/[0.05] px-3 py-3 ring-1 ring-white/10">
         <div className="flex items-center justify-between gap-2">
           <p className="truncate text-sm font-semibold">{settings.restaurantName}</p>
-          <span className="inline-flex items-center gap-1 rounded-full bg-lime px-2 py-0.5 text-[10px] font-bold tracking-wider text-carbon uppercase">
+          <span className="inline-flex items-center gap-1 rounded-full bg-pink-light px-2 py-0.5 text-[10px] font-bold tracking-wider text-carbon uppercase">
             <FlaskConical size={11} aria-hidden />
             {t('app.demoBadge')}
           </span>
@@ -85,10 +85,10 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
                 {({ isActive }) => (
                   <>
                     <span
-                      className={cn('absolute left-0 h-5 w-[3px] rounded-r-full bg-lime transition-opacity', isActive ? 'opacity-100' : 'opacity-0')}
+                      className={cn('absolute left-0 h-5 w-[3px] rounded-r-full bg-pink transition-opacity', isActive ? 'opacity-100' : 'opacity-0')}
                       aria-hidden
                     />
-                    <Icon size={18} aria-hidden className={isActive ? 'text-lime' : ''} />
+                    <Icon size={18} aria-hidden className={isActive ? 'text-pink-light' : ''} />
                     {t(`nav.${key}`)}
                   </>
                 )}
@@ -105,7 +105,7 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
           onClick={onNavigate}
           className="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-white/[0.04]"
         >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-lime text-[13px] font-bold text-carbon" aria-hidden>
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand text-[13px] font-bold text-white" aria-hidden>
             {initials(settings.ownerName) || 'K'}
           </span>
           <span className="min-w-0">
@@ -138,7 +138,7 @@ export function AppLayout() {
 
   return (
     <PeriodProvider>
-      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-lime focus:px-4 focus:py-2 focus:text-carbon">
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-white">
         {t('app.skipToContent')}
       </a>
       <div className="min-h-screen lg:pl-[264px]">
@@ -181,7 +181,7 @@ export function AppLayout() {
           </div>
         )}
 
-        <div className="border-b border-lime/60 bg-lime-soft">
+        <div className="border-b border-brand/20 bg-brand-soft">
           <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2 text-[13px] sm:px-6 lg:px-10">
             <p className="flex items-center gap-2 text-carbon">
               <FlaskConical size={14} aria-hidden />

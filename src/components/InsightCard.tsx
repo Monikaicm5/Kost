@@ -54,7 +54,7 @@ export function InsightCard({ insight, compact = false }: { insight: Insight; co
           {insight.link && (
             <Link
               to={insight.link}
-              className="mt-3 inline-flex items-center gap-1 text-[13px] font-semibold text-carbon underline decoration-lime decoration-2 underline-offset-4 hover:decoration-carbon"
+              className="mt-3 inline-flex items-center gap-1 text-[13px] font-semibold text-carbon underline decoration-pink decoration-2 underline-offset-4 hover:decoration-carbon"
             >
               {t('insights.open', { page: t(`nav.${pageKey(insight.link)}`) })}
               <ArrowRight size={14} aria-hidden />

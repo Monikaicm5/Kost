@@ -26,7 +26,7 @@ export function LanguageToggle({ tone = 'light' }: { tone?: 'light' | 'dark' }) 
             'h-7 rounded-lg px-2.5 text-[12px] font-semibold transition-colors',
             lang === l.code
               ? tone === 'dark'
-                ? 'bg-lime text-carbon'
+                ? 'bg-brand text-white'
                 : 'bg-carbon text-white'
               : tone === 'dark'
                 ? 'text-white/70 hover:text-white'

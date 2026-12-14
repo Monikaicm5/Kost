@@ -1,6 +1,6 @@
 import { cn } from './cn';
 
-/** The "kosts." wordmark. The period is the brand's electric-lime accent. */
+/** The "kosts." wordmark. The period is the brand's pink accent. */
 export function Logo({ tone = 'dark', className }: { tone?: 'dark' | 'light'; className?: string }) {
   return (
     <span
@@ -15,7 +15,7 @@ export function Logo({ tone = 'dark', className }: { tone?: 'dark' | 'light'; cl
       <span
         aria-hidden
         className={cn(
-          'ml-[0.06em] inline-block h-[0.26em] w-[0.26em] rounded-[2px] bg-lime',
+          'ml-[0.06em] inline-block h-[0.26em] w-[0.26em] rounded-[2px] bg-pink',
           tone === 'dark' && 'ring-1 ring-carbon',
         )}
       />

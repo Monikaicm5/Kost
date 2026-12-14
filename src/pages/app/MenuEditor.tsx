@@ -387,7 +387,7 @@ export default function MenuEditor() {
               <div className="mt-4 grid grid-cols-2 gap-3">
                 <div>
                   <p className="text-[12px] text-white/60">{t('menu.foodCostPct')}</p>
-                  <p className={cn('font-display tabular text-2xl font-semibold', cost.status === 'over' || cost.status === 'negative' ? 'text-[#ff8a8f]' : 'text-lime')} aria-live="polite">
+                  <p className={cn('font-display tabular text-2xl font-semibold', cost.status === 'over' || cost.status === 'negative' ? 'text-[#ff8a8f]' : 'text-positive-light')} aria-live="polite">
                     {cost.foodCostPct !== null ? fmt.pct(cost.foodCostPct) : '—'}
                   </p>
                 </div>

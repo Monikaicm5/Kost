@@ -58,7 +58,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
             >
               <Icon
                 size={18}
-                className={cn('mt-0.5 shrink-0', toast.kind === 'error' ? 'text-[#ff8a8f]' : 'text-lime')}
+                className={cn('mt-0.5 shrink-0', toast.kind === 'error' ? 'text-[#ff8a8f]' : 'text-positive-light')}
                 aria-hidden
               />
               <p className="flex-1 leading-snug">{toast.message}</p>

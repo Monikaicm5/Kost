@@ -38,7 +38,7 @@ export function StatTile({ label, value, delta, deltaLabel, inverse, hint, badge
       <p
         className={cn(
           'font-display tabular truncate text-2xl font-semibold tracking-tight sm:text-[28px]',
-          tone === 'positive' && (emphasis ? 'text-lime' : 'text-positive'),
+          tone === 'positive' && (emphasis ? 'text-positive-light' : 'text-positive'),
           tone === 'negative' && (emphasis ? 'text-[#ff8a8f]' : 'text-negative'),
         )}
       >
@@ -50,7 +50,7 @@ export function StatTile({ label, value, delta, deltaLabel, inverse, hint, badge
             className={cn(
               'inline-flex items-center gap-0.5 font-semibold',
               !hasDelta && (emphasis ? 'text-white/60' : 'text-muted'),
-              hasDelta && good && (emphasis ? 'text-lime' : 'text-positive'),
+              hasDelta && good && (emphasis ? 'text-positive-light' : 'text-positive'),
               hasDelta && bad && (emphasis ? 'text-[#ff8a8f]' : 'text-negative'),
               hasDelta && !good && !bad && (emphasis ? 'text-white/70' : 'text-muted'),
             )}

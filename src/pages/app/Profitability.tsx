@@ -164,7 +164,7 @@ export default function Profitability() {
                   return (
                     <tr key={item.id} className="border-b border-line/70 last:border-0 hover:bg-paper/60">
                       <td className="min-w-[190px] px-3 py-3">
-                        <Link to={`/app/menu/${item.id}`} className="font-medium hover:underline hover:decoration-lime hover:decoration-2 hover:underline-offset-4">
+                        <Link to={`/app/menu/${item.id}`} className="font-medium hover:underline hover:decoration-pink hover:decoration-2 hover:underline-offset-4">
                           {item.name}
                         </Link>
                         <p className="text-[12px] text-muted">{t(`menuCategories.${item.category}`)}</p>
@@ -205,7 +205,7 @@ export default function Profitability() {
 
         <Card className="p-5">
           <div className="flex items-center gap-2">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-lime text-carbon" aria-hidden>
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand text-white" aria-hidden>
               <Lightbulb size={16} />
             </span>
             <h2 className="text-[15px] font-semibold">{t('profitability.insightTitle')}</h2>

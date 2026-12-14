@@ -82,7 +82,7 @@ export default function Overview() {
           value={fmt.money(current.operatingProfit)}
           tone={isLoss ? 'negative' : 'positive'}
           hint={current.operatingMargin !== null ? `${t('overview.margin')}: ${fmt.pct(current.operatingMargin)}` : undefined}
-          badge={<Badge tone="lime">{t('common.recorded')}</Badge>}
+          badge={<Badge tone="brand">{t('common.recorded')}</Badge>}
         />
         <StatTile
           label={t('overview.margin')}

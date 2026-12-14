@@ -159,7 +159,7 @@ function IngredientFormModal({ editing, onClose }: { editing: Ingredient | 'new'
           </Field>
         </div>
 
-        <div className="rounded-xl bg-lime-soft px-4 py-3 text-sm font-medium ring-1 ring-lime sm:col-span-2" aria-live="polite">
+        <div className="rounded-xl bg-brand-soft px-4 py-3 text-sm font-medium ring-1 ring-brand/30 sm:col-span-2" aria-live="polite">
           {previewCost !== null
             ? t('ingredients.preview', { cost: fmt.moneyPrecise(previewCost), unit: t(`units.${form.unit}`) })
             : `${t('ingredients.costPerUnit')}: —`}
